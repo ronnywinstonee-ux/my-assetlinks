@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.example.retailshop",
+    "sha256_cert_fingerprints":
+    ["FA:C6:17:45:DC:09:03:F5:96:3B:DB:38:17:BB:20:0F:0E:59:E0:AF:59:EB:23:41:1B:49:59:8E:FA:D1:1E:FB"]
+  }
+}]
